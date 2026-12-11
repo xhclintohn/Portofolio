@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">nodeX</title>
+  <desc id="desc">nodeX WhatsApp bot hosting</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07120d"/><stop offset="1" stop-color="#0b1110"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34f28a"/><stop offset="1" stop-color="#12a85b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="36" fill="url(#bg)"/>
+  <circle cx="950" cy="90" r="220" fill="#1bdd75" opacity=".06"/><circle cx="160" cy="550" r="260" fill="#1bdd75" opacity=".04"/>
+  <g transform="translate(170 170)" fill="none" stroke="url(#accent)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 110 150 35 260 110 205 245 75 245Z" opacity=".9"/>
+    <path d="M40 110 75 245M150 35 205 245M260 110 75 245" opacity=".55"/>
+  </g>
+  <g fill="#b5ffd2"><circle cx="210" cy="205" r="10"/><circle cx="320" cy="130" r="10"/><circle cx="430" cy="205" r="10"/><circle cx="375" cy="340" r="10"/><circle cx="245" cy="340" r="10"/></g>
+  <text x="470" y="330" fill="#e8fff1" font-family="Arial, Helvetica, sans-serif" font-size="126" font-weight="800" letter-spacing="-5">node<tspan fill="#37ee8c">X</tspan></text>
+  <text x="478" y="390" fill="#8aa695" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="5">BOT HOSTING, SIMPLIFIED</text>
+</svg>
