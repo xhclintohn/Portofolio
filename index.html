@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clinton Mwenda - Backend Developer</title>
 <meta name="description" content="Clinton Mwenda is a final-year Software Engineering student at Kenya Methodist University and a backend developer in Meru, Kenya. He builds live products with Node.js and TypeScript, including Nyx Hosting, Nyx APIs and Toxic-MD.">
+<meta property="og:title" content="Clinton Mwenda - Backend Developer">
+<meta property="og:description" content="Backend developer in Meru, Kenya. I build live products with Node.js and TypeScript: Nyx Hosting, Nyx APIs, ProwlPay and Toxic-MD.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfolio.xhclinton.me/">
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +24,7 @@
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
+      <a href="Clinton_Mwenda_CV.pdf" download="Clinton_Mwenda_CV.pdf">Download CV</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
   </div>
@@ -29,8 +34,8 @@
   <section class="hero">
     <div class="wrap">
       <p class="eyebrow">Meru, Kenya - Available for junior backend roles and internships</p>
-      <h1>Hi, I am Clinton Mwenda.<br>I build backend systems that stay up.</h1>
-      <p class="lede">Final-year Software Engineering student at Kenya Methodist University, expected graduation 2027. I build live products in Node.js and TypeScript: a hosting platform, a public API service, Kenyan M-PESA payment flows, and a WhatsApp bot with 1,700+ forks on GitHub.</p>
+      <h1>Clinton Mwenda - Backend Developer.<br>I build APIs, hosting and payment systems that stay up.</h1>
+      <p class="lede">Final-year Software Engineering student at Kenya Methodist University, expected graduation 2027, looking for a junior backend role or internship. I build live products with Node.js and TypeScript: a hosting platform, a public API service, Kenyan M-PESA payment flows, and a WhatsApp bot with 1,700+ forks on GitHub.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#projects">View my projects</a>
         <a class="btn btn-ghost" href="https://github.com/xhclintohn" target="_blank" rel="noopener">GitHub - xhclintohn</a>
@@ -45,14 +50,6 @@
     </div>
   </section>
 
-  <section class="section" id="about">
-    <div class="wrap narrow">
-      <h2>About</h2>
-      <p>I like backend work best: APIs, databases, deployments, and the unglamorous debugging that keeps things running. Most of what I have learned, I learned by shipping. I run a small hosting platform, I maintain a public API service, and I answer real users on GitHub when things break. I test every API before I ship it, I chain fallbacks until one works, and I document as I go so other people can actually use what I build.</p>
-      <p>I am based in Meru, Kenya, and I am looking for a junior backend role or an internship where I can keep learning on real systems.</p>
-    </div>
-  </section>
-
   <section class="section alt" id="projects">
     <div class="wrap">
       <h2>Projects</h2>
@@ -60,62 +57,55 @@
       <div class="grid">
 
         <article class="card">
-          <p class="card-tag">JavaScript - Node.js - v1.2.35</p>
+          <p class="card-tag">JavaScript - Node.js - v1.2.35 - Solo build</p>
           <h3>Toxic-MD</h3>
-          <p>Multi-device WhatsApp bot for group moderation, automation, AI chat and media tools. 244 stars and 1,726 forks on GitHub, with a 17-language interface and sports scores.</p>
+          <p><strong>Problem:</strong> WhatsApp groups need moderation, automation and media tools, but most bots are hard to deploy and keep running.</p>
+          <p><strong>Result:</strong> a multi-device bot with group protection, AI chat, media tools and a 17-language interface. 244 stars and 1,726 forks on GitHub.</p>
           <p class="card-links"><a href="https://github.com/xhclintohn/Toxic-MD" target="_blank" rel="noopener">GitHub</a></p>
         </article>
 
         <article class="card">
-          <p class="card-tag">TypeScript - v1.41.1 - Live</p>
+          <p class="card-tag">TypeScript - v1.41.1 - Live - Solo build</p>
           <h3>Nyx Hosting</h3>
-          <p>Hosting platform for WhatsApp bots, websites and Pterodactyl panels, with payments and a dashboard. I built the deploy flow, the WhatsApp pairing flow and the Android app.</p>
+          <p><strong>Problem:</strong> deploying a WhatsApp bot or a site meant jumping between hosts, panels and payment pages.</p>
+          <p><strong>Result:</strong> one platform for bot deploys, site hosting and Pterodactyl panels, with payments and a dashboard. Live on Northflank, plus a Kotlin Android app.</p>
           <p class="card-links"><a href="https://hosting.nyxtechs.net" target="_blank" rel="noopener">Live site</a></p>
         </article>
 
         <article class="card">
-          <p class="card-tag">TypeScript - Express - MongoDB - v1.0.3 - Live</p>
+          <p class="card-tag">TypeScript - Express - MongoDB - v1.0.3 - Live - Solo build</p>
           <h3>Nyx APIs</h3>
-          <p>Public API service with 981 endpoints. I audited all of them, verified 533 live, and fixed reliability by replacing a failing proxy layer with direct fetch. One slow endpoint went from over 60 seconds to about 6 seconds.</p>
+          <p><strong>Problem:</strong> a 981-endpoint API service was slow and unreliable because its proxy layer kept failing.</p>
+          <p><strong>Result:</strong> audited all 981 endpoints, verified 533 live, and replaced the proxy layer with direct fetch. One endpoint went from over 60 seconds to about 6 seconds.</p>
           <p class="card-links"><a href="https://apis.nyxtechs.net" target="_blank" rel="noopener">Live site</a></p>
         </article>
 
         <article class="card">
-          <p class="card-tag">React - TypeScript - Express - PostgreSQL - Live</p>
+          <p class="card-tag">React - TypeScript - Express - PostgreSQL - Live - Solo build</p>
           <h3>ProwlPay</h3>
-          <p>Kenyan payment gateway: M-PESA Daraja STK Push, C2B and B2C transfers, service tokens and wallet funding. React frontend with an Express and PostgreSQL backend.</p>
+          <p><strong>Problem:</strong> Kenyan businesses need a simple way to take M-PESA payments and send money out, without a complex setup.</p>
+          <p><strong>Result:</strong> a payment gateway with Daraja STK Push, C2B and B2C transfers, service tokens and wallet funding to any M-PESA number.</p>
           <p class="card-links"><a href="https://prowlpay.co.ke" target="_blank" rel="noopener">Live site</a></p>
         </article>
 
         <article class="card">
-          <p class="card-tag">React 19 - Express 5 - SQLite - Live</p>
-          <h3>nodeX</h3>
-          <p>Platform for deploying WhatsApp bots in one tap: bot marketplace, My Bots, session recovery and M-PESA top-ups through ProwlPay STK Push.</p>
-          <p class="card-links"><a href="https://nodex.wolvarex.com" target="_blank" rel="noopener">Live site</a></p>
-        </article>
-
-        <article class="card">
-          <p class="card-tag">JavaScript - npm v1.9.6</p>
+          <p class="card-tag">JavaScript - npm v1.9.6 - Solo build</p>
           <h3>toxic-baileys</h3>
-          <p>Maintained fork of the Baileys WhatsApp Web API, published on npm and used as the base for Toxic-MD. Adds LID identity mapping, view-once recovery, group statuses, channels and HD media.</p>
+          <p><strong>Problem:</strong> the upstream WhatsApp Web API could not identify senders in many groups and lacked view-once recovery and group statuses.</p>
+          <p><strong>Result:</strong> a maintained fork on npm that adds LID identity mapping, view-once recovery, group statuses, channels and HD media, and powers Toxic-MD.</p>
           <p class="card-links"><a href="https://github.com/xhclintohn/Baileys" target="_blank" rel="noopener">GitHub</a> <a href="https://www.npmjs.com/package/toxic-baileys" target="_blank" rel="noopener">npm</a></p>
         </article>
 
-        <article class="card">
-          <p class="card-tag">Node.js - Zero dependencies - v1.0.0</p>
-          <h3>Nyx-Stk-Push</h3>
-          <p>Small, plain M-PESA STK Push checkout for a Safaricom Buy Goods Till using Daraja. No database, no accounts, no dependencies. Secrets stay server side and 27 automated tests pass.</p>
-          <p class="card-links"><a href="https://github.com/xhclintohn/Nyx-Stk-Push" target="_blank" rel="noopener">GitHub</a></p>
-        </article>
-
-        <article class="card">
-          <p class="card-tag">TypeScript - MongoDB - v1.1.2</p>
-          <h3>Akira-Bot</h3>
-          <p>TypeScript WhatsApp bot with session-based auth and MongoDB, built on toxic-baileys. Clean command structure with moderation, AI chat and media tools.</p>
-          <p class="card-links"><a href="https://github.com/xhclintohn/Akira-Bot" target="_blank" rel="noopener">GitHub</a></p>
-        </article>
-
       </div>
+      <p class="more-line">More on GitHub: <a href="https://github.com/xhclintohn/Nyx-Stk-Push" target="_blank" rel="noopener">Nyx-Stk-Push</a> (M-PESA Till checkout, 27 tests), <a href="https://nodex.wolvarex.com" target="_blank" rel="noopener">nodeX</a> (one-tap bot hosting, live), <a href="https://github.com/xhclintohn/Akira-Bot" target="_blank" rel="noopener">Akira-Bot</a> and <a href="https://github.com/wolvarex-254/WOLF-BOT" target="_blank" rel="noopener">WOLF-BOT</a>.</p>      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap narrow">
+      <h2>About</h2>
+      <p>I like backend work best: APIs, databases, deployments, and the unglamorous debugging that keeps things running. Most of what I have learned, I learned by shipping. I run a small hosting platform, I maintain a public API service, and I answer real users on GitHub when things break. I test every API before I ship it, I chain fallbacks until one works, and I document as I go so other people can actually use what I build.</p>
+      <p>I am based in Meru, Kenya, and I am looking for a junior backend role or an internship where I can keep learning on real systems.</p>
     </div>
   </section>
 
