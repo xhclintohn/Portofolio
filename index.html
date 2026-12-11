@@ -4,165 +4,214 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clinton Mwenda - Backend Developer</title>
-<meta name="description" content="Clinton Mwenda is a final-year Software Engineering student at Kenya Methodist University and a backend developer in Meru, Kenya. He builds live products with Node.js and TypeScript, including Nyx Hosting, Nyx APIs and Toxic-MD.">
+<meta name="description" content="Clinton Mwenda is a final-year Software Engineering student at Kenya Methodist University and a backend developer in Meru, Kenya. He builds live products with Node.js and TypeScript: Nyx Hosting, Nyx APIs, ProwlPay and Toxic-MD.">
 <meta property="og:title" content="Clinton Mwenda - Backend Developer">
 <meta property="og:description" content="Backend developer in Meru, Kenya. I build live products with Node.js and TypeScript: Nyx Hosting, Nyx APIs, ProwlPay and Toxic-MD.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.xhclinton.me/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a44'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='bold' fill='%238fd3de' text-anchor='middle'%3ECM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-<header class="site-header">
+<header class="site-header" id="siteHeader">
   <div class="wrap header-inner">
-    <a class="logo" href="#top">Clinton Mwenda</a>
+    <a class="logo" href="#top"><span class="logo-mark">CM</span> Clinton Mwenda</a>
     <nav class="nav" id="nav">
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
-      <a href="Clinton_Mwenda_CV.pdf" download="Clinton_Mwenda_CV.pdf">Download CV</a>
     </nav>
+    <a class="btn btn-cv btn-small" href="Clinton_Mwenda_CV.pdf" download="Clinton_Mwenda_CV.pdf">Download CV</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
   </div>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Meru, Kenya - Available for junior backend roles and internships</p>
-      <h1>Clinton Mwenda - Backend Developer.<br>I build APIs, hosting and payment systems that stay up.</h1>
-      <p class="lede">Final-year Software Engineering student at Kenya Methodist University, expected graduation 2027, looking for a junior backend role or internship. I build live products with Node.js and TypeScript: a hosting platform, a public API service, Kenyan M-PESA payment flows, and a WhatsApp bot with 1,700+ forks on GitHub.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#projects">View my projects</a>
-        <a class="btn btn-ghost" href="https://github.com/xhclintohn" target="_blank" rel="noopener">GitHub - xhclintohn</a>
-        <a class="btn btn-cv" href="Clinton_Mwenda_CV.pdf" download="Clinton_Mwenda_CV.pdf">Download CV (PDF)</a>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Hi, I'm</p>
+        <h1>Clinton<br>Mwenda<span class="dot">.</span></h1>
+        <p class="role-line"><span id="typedRole">Backend Developer</span><span class="caret"></span></p>
+        <p class="lede">I build APIs, hosting and payment systems that stay up. Final-year Software Engineering student at Kenya Methodist University, expected graduation 2027, looking for a junior backend role or internship.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#projects">View my work</a>
+          <a class="btn btn-ghost-light" href="https://github.com/xhclintohn" target="_blank" rel="noopener">GitHub - xhclintohn</a>
+          <a class="btn btn-cv" href="Clinton_Mwenda_CV.pdf" download="Clinton_Mwenda_CV.pdf">Download CV (PDF)</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong><span class="count" data-target="1726">0</span></strong><span>forks on Toxic-MD</span></div>
+          <div class="stat"><strong><span class="count" data-target="244">0</span></strong><span>stars on Toxic-MD</span></div>
+          <div class="stat"><strong><span class="count" data-target="533">0</span></strong><span>live API endpoints</span></div>
+          <div class="stat"><strong><span class="count" data-target="981">0</span></strong><span>endpoints audited</span></div>
+        </div>
       </div>
-      <div class="stats">
-        <div class="stat"><strong>1,726</strong><span>forks on Toxic-MD</span></div>
-        <div class="stat"><strong>244</strong><span>stars on Toxic-MD</span></div>
-        <div class="stat"><strong>533</strong><span>live API endpoints</span></div>
-        <div class="stat"><strong>3</strong><span>products live in production</span></div>
+      <div class="hero-visual reveal">
+        <div class="terminal">
+          <div class="term-bar"><span class="term-dot red"></span><span class="term-dot amber"></span><span class="term-dot green"></span><span class="term-title">clinton@nyx: ~/toxic-md</span></div>
+          <div class="term-body">
+            <p><span class="prompt">$</span> npm run deploy <span class="term-ok">-- production</span></p>
+            <p class="term-dim">Deploying Toxic-MD v1.2.35 ...</p>
+            <p><span class="term-ok">OK</span> Bot connected <span class="term-dim">- multi-device, no QR rescan</span></p>
+            <p><span class="term-ok">OK</span> Nyx APIs <span class="term-dim">- GET /api/play - 200 in 5.8s</span></p>
+            <p><span class="term-ok">OK</span> M-PESA STK Push <span class="term-dim">- callback received, KES 80 paid</span></p>
+            <p><span class="prompt">$</span> <span id="termTyped"></span><span class="caret"></span></p>
+          </div>
+        </div>
+        <div class="float-card float-1">
+          <strong>Nyx Hosting</strong><span>Live - v1.41.1</span>
+        </div>
+        <div class="float-card float-2">
+          <strong>Toxic-MD</strong><span>1,726 forks on GitHub</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section alt" id="projects">
+  <section class="section" id="projects">
     <div class="wrap">
-      <h2>Projects</h2>
-      <p class="section-intro">The work I am proudest of. Everything below is live or public, and every link works.</p>
-      <div class="grid">
+      <p class="section-label reveal">Selected work</p>
+      <h2 class="reveal">Projects that are live, not just demos</h2>
+      <p class="section-intro reveal">Every project below runs in production or is public on GitHub. Click through and it works.</p>
 
-        <article class="card">
+      <article class="featured reveal">
+        <div class="featured-visual">
+          <span class="featured-badge">Featured</span>
+          <p class="featured-icon">TM</p>
+          <p class="featured-metrics"><strong>1,726</strong> forks &nbsp;-&nbsp; <strong>244</strong> stars &nbsp;-&nbsp; <strong>17</strong> languages</p>
+        </div>
+        <div class="featured-copy">
           <p class="card-tag">JavaScript - Node.js - v1.2.35 - Solo build</p>
           <h3>Toxic-MD</h3>
           <p><strong>Problem:</strong> WhatsApp groups need moderation, automation and media tools, but most bots are hard to deploy and keep running.</p>
-          <p><strong>Result:</strong> a multi-device bot with group protection, AI chat, media tools and a 17-language interface. 244 stars and 1,726 forks on GitHub.</p>
+          <p><strong>Result:</strong> a multi-device bot with group protection, AI chat, media tools and sports scores, used and forked by thousands of developers.</p>
+          <div class="chip-row"><span>Baileys</span><span>Groq AI</span><span>Group moderation</span><span>View-once recovery</span></div>
           <p class="card-links"><a href="https://github.com/xhclintohn/Toxic-MD" target="_blank" rel="noopener">GitHub</a></p>
+        </div>
+      </article>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-visual v-nyx"><span>NH</span></div>
+          <div class="card-body">
+            <p class="card-tag">TypeScript - v1.41.1 - Live - Solo build</p>
+            <h3>Nyx Hosting</h3>
+            <p><strong>Problem:</strong> deploying a WhatsApp bot or a site meant jumping between hosts, panels and payment pages.</p>
+            <p><strong>Result:</strong> one platform for bot deploys, site hosting and Pterodactyl panels, with payments and a dashboard. Live on Northflank, plus a Kotlin Android app.</p>
+            <p class="card-links"><a href="https://hosting.nyxtechs.net" target="_blank" rel="noopener">Live site</a></p>
+          </div>
         </article>
 
-        <article class="card">
-          <p class="card-tag">TypeScript - v1.41.1 - Live - Solo build</p>
-          <h3>Nyx Hosting</h3>
-          <p><strong>Problem:</strong> deploying a WhatsApp bot or a site meant jumping between hosts, panels and payment pages.</p>
-          <p><strong>Result:</strong> one platform for bot deploys, site hosting and Pterodactyl panels, with payments and a dashboard. Live on Northflank, plus a Kotlin Android app.</p>
-          <p class="card-links"><a href="https://hosting.nyxtechs.net" target="_blank" rel="noopener">Live site</a></p>
+        <article class="card reveal">
+          <div class="card-visual v-api"><span>API</span></div>
+          <div class="card-body">
+            <p class="card-tag">TypeScript - Express - MongoDB - v1.0.3 - Live - Solo build</p>
+            <h3>Nyx APIs</h3>
+            <p><strong>Problem:</strong> a 981-endpoint API service was slow and unreliable because its proxy layer kept failing.</p>
+            <p><strong>Result:</strong> audited all 981 endpoints, verified 533 live, and replaced the proxy layer with direct fetch. One endpoint went from over 60 seconds to about 6 seconds.</p>
+            <p class="card-links"><a href="https://apis.nyxtechs.net" target="_blank" rel="noopener">Live site</a></p>
+          </div>
         </article>
 
-        <article class="card">
-          <p class="card-tag">TypeScript - Express - MongoDB - v1.0.3 - Live - Solo build</p>
-          <h3>Nyx APIs</h3>
-          <p><strong>Problem:</strong> a 981-endpoint API service was slow and unreliable because its proxy layer kept failing.</p>
-          <p><strong>Result:</strong> audited all 981 endpoints, verified 533 live, and replaced the proxy layer with direct fetch. One endpoint went from over 60 seconds to about 6 seconds.</p>
-          <p class="card-links"><a href="https://apis.nyxtechs.net" target="_blank" rel="noopener">Live site</a></p>
+        <article class="card reveal">
+          <div class="card-visual v-pay"><span>KES</span></div>
+          <div class="card-body">
+            <p class="card-tag">React - TypeScript - Express - PostgreSQL - Live - Solo build</p>
+            <h3>ProwlPay</h3>
+            <p><strong>Problem:</strong> Kenyan businesses need a simple way to take M-PESA payments and send money out, without a complex setup.</p>
+            <p><strong>Result:</strong> a payment gateway with Daraja STK Push, C2B and B2C transfers, service tokens and wallet funding to any M-PESA number.</p>
+            <p class="card-links"><a href="https://prowlpay.co.ke" target="_blank" rel="noopener">Live site</a></p>
+          </div>
         </article>
 
-        <article class="card">
-          <p class="card-tag">React - TypeScript - Express - PostgreSQL - Live - Solo build</p>
-          <h3>ProwlPay</h3>
-          <p><strong>Problem:</strong> Kenyan businesses need a simple way to take M-PESA payments and send money out, without a complex setup.</p>
-          <p><strong>Result:</strong> a payment gateway with Daraja STK Push, C2B and B2C transfers, service tokens and wallet funding to any M-PESA number.</p>
-          <p class="card-links"><a href="https://prowlpay.co.ke" target="_blank" rel="noopener">Live site</a></p>
+        <article class="card reveal">
+          <div class="card-visual v-bai"><span>TB</span></div>
+          <div class="card-body">
+            <p class="card-tag">JavaScript - npm v1.9.6 - Solo build</p>
+            <h3>toxic-baileys</h3>
+            <p><strong>Problem:</strong> the upstream WhatsApp Web API could not identify senders in many groups and lacked view-once recovery and group statuses.</p>
+            <p><strong>Result:</strong> a maintained fork on npm that adds LID identity mapping, view-once recovery, group statuses, channels and HD media, and powers Toxic-MD.</p>
+            <p class="card-links"><a href="https://github.com/xhclintohn/Baileys" target="_blank" rel="noopener">GitHub</a> <a href="https://www.npmjs.com/package/toxic-baileys" target="_blank" rel="noopener">npm</a></p>
+          </div>
         </article>
-
-        <article class="card">
-          <p class="card-tag">JavaScript - npm v1.9.6 - Solo build</p>
-          <h3>toxic-baileys</h3>
-          <p><strong>Problem:</strong> the upstream WhatsApp Web API could not identify senders in many groups and lacked view-once recovery and group statuses.</p>
-          <p><strong>Result:</strong> a maintained fork on npm that adds LID identity mapping, view-once recovery, group statuses, channels and HD media, and powers Toxic-MD.</p>
-          <p class="card-links"><a href="https://github.com/xhclintohn/Baileys" target="_blank" rel="noopener">GitHub</a> <a href="https://www.npmjs.com/package/toxic-baileys" target="_blank" rel="noopener">npm</a></p>
-        </article>
-
       </div>
-      <p class="more-line">More on GitHub: <a href="https://github.com/xhclintohn/Nyx-Stk-Push" target="_blank" rel="noopener">Nyx-Stk-Push</a> (M-PESA Till checkout, 27 tests), <a href="https://nodex.wolvarex.com" target="_blank" rel="noopener">nodeX</a> (one-tap bot hosting, live), <a href="https://github.com/xhclintohn/Akira-Bot" target="_blank" rel="noopener">Akira-Bot</a> and <a href="https://github.com/wolvarex-254/WOLF-BOT" target="_blank" rel="noopener">WOLF-BOT</a>.</p>      </div>
+      <p class="more-line reveal">More on GitHub: <a href="https://github.com/xhclintohn/Nyx-Stk-Push" target="_blank" rel="noopener">Nyx-Stk-Push</a> (M-PESA Till checkout, 27 tests), <a href="https://nodex.wolvarex.com" target="_blank" rel="noopener">nodeX</a> (one-tap bot hosting, live), <a href="https://github.com/xhclintohn/Akira-Bot" target="_blank" rel="noopener">Akira-Bot</a> and <a href="https://github.com/wolvarex-254/WOLF-BOT" target="_blank" rel="noopener">WOLF-BOT</a>.</p>
     </div>
   </section>
 
-  <section class="section" id="about">
-    <div class="wrap narrow">
-      <h2>About</h2>
-      <p>I like backend work best: APIs, databases, deployments, and the unglamorous debugging that keeps things running. Most of what I have learned, I learned by shipping. I run a small hosting platform, I maintain a public API service, and I answer real users on GitHub when things break. I test every API before I ship it, I chain fallbacks until one works, and I document as I go so other people can actually use what I build.</p>
-      <p>I am based in Meru, Kenya, and I am looking for a junior backend role or an internship where I can keep learning on real systems.</p>
-    </div>
-  </section>
-
-  <section class="section" id="skills">
+  <section class="section dark" id="skills">
     <div class="wrap">
-      <h2>Skills</h2>
-      <div class="skills-grid">
-        <div>
-          <h3>Languages</h3>
-          <p>JavaScript, TypeScript, Python, Rust</p>
+      <p class="section-label reveal">Technical expertise</p>
+      <h2 class="reveal">The stack I actually ship with</h2>
+      <p class="section-intro reveal">No percentage bars for show. These are the tools I use every week, in production.</p>
+      <div class="skills-wrap">
+        <div class="skill-bars reveal">
+          <div class="skill"><div class="skill-head"><span>JavaScript / TypeScript</span><span>Core</span></div><div class="bar"><span class="fill" data-width="92"></span></div></div>
+          <div class="skill"><div class="skill-head"><span>Node.js / Express</span><span>Core</span></div><div class="bar"><span class="fill" data-width="90"></span></div></div>
+          <div class="skill"><div class="skill-head"><span>MongoDB / PostgreSQL / SQLite</span><span>Strong</span></div><div class="bar"><span class="fill" data-width="84"></span></div></div>
+          <div class="skill"><div class="skill-head"><span>M-PESA Daraja (STK Push, C2B, B2C)</span><span>Strong</span></div><div class="bar"><span class="fill" data-width="88"></span></div></div>
+          <div class="skill"><div class="skill-head"><span>React / Vite</span><span>Working</span></div><div class="bar"><span class="fill" data-width="74"></span></div></div>
+          <div class="skill"><div class="skill-head"><span>Python / Rust</span><span>Working</span></div><div class="bar"><span class="fill" data-width="62"></span></div></div>
         </div>
-        <div>
-          <h3>Backend</h3>
-          <p>Node.js, Express, REST APIs, MongoDB, PostgreSQL, SQLite, M-PESA Daraja (STK Push, C2B, B2C)</p>
-        </div>
-        <div>
-          <h3>Frontend</h3>
-          <p>React, Vite, HTML, CSS</p>
-        </div>
-        <div>
-          <h3>Tools and platforms</h3>
-          <p>Git, GitHub, npm, PM2, Northflank, Heroku, Render, VPS deployment, Android (Kotlin, WebView), automated testing</p>
+        <div class="skill-chips reveal">
+          <h3>Also in my toolbox</h3>
+          <div class="chip-row big">
+            <span>Baileys / WhatsApp Web API</span><span>REST APIs</span><span>Git / GitHub</span><span>npm</span><span>PM2</span><span>Northflank</span><span>Heroku</span><span>Render</span><span>VPS deployment</span><span>Android (Kotlin, WebView)</span><span>Automated testing</span><span>Webhooks</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section alt" id="experience">
-    <div class="wrap narrow">
-      <h2>Experience</h2>
-      <h3>Independent Developer - ToxicxTech / Nyx</h3>
-      <p class="muted">2024 - Present - Meru, Kenya</p>
-      <p>Design, build and maintain the projects above, from the API and database to deployment, monitoring and user support. I answer user issues on GitHub in plain language and keep changelogs and READMEs up to date so users can follow each release.</p>
-      <p>Client work: website and promo video for Meru Naturals, a local beauty business in Meru Town.</p>
+  <section class="section" id="process">
+    <div class="wrap">
+      <p class="section-label reveal">How I build</p>
+      <h2 class="reveal">A simple process, every time</h2>
+      <div class="steps">
+        <div class="step reveal"><span class="step-num">1</span><h3>Understand the problem</h3><p>What needs to work, for whom, and what happens when it breaks. I read the real docs first, not a tutorial.</p></div>
+        <div class="step reveal"><span class="step-num">2</span><h3>Build and test it live</h3><p>Small pieces, tested against the real API as I go. Every API gets tested before it ships, with a fallback chained behind it.</p></div>
+        <div class="step reveal"><span class="step-num">3</span><h3>Ship it, then support it</h3><p>Deploy, check the live site, verify the push by reading it back from GitHub, write the changelog, and answer users when they report a bug.</p></div>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="education">
+  <section class="section alt" id="about">
     <div class="wrap narrow">
-      <h2>Education</h2>
-      <h3>Kenya Methodist University (KeMU)</h3>
-      <p class="muted">Software Engineering - Expected graduation 2027</p>
-      <p>Final-year student. Coursework covers software design, databases and systems. Most of my practical backend experience comes from the live projects above, built alongside my degree.</p>
+      <p class="section-label reveal">About</p>
+      <h2 class="reveal">Backend first, by choice</h2>
+      <p class="reveal">I like backend work best: APIs, databases, deployments, and the unglamorous debugging that keeps things running. Most of what I have learned, I learned by shipping. I run a small hosting platform, I maintain a public API service, and I answer real users on GitHub when things break.</p>
+      <p class="reveal">I am based in Meru, Kenya, and I am looking for a junior backend role or an internship where I can keep learning on real systems.</p>
     </div>
   </section>
 
-  <section class="section contact" id="contact">
+  <section class="section" id="experience">
     <div class="wrap narrow">
-      <h2>Contact</h2>
-      <p>If you are hiring for a junior backend role or an internship, I would love to hear from you.</p>
-      <p class="contact-lines">
+      <h2 class="reveal">Experience and education</h2>
+      <div class="timeline reveal">
+        <div class="tl-item"><span class="tl-date">2024 - Present</span><h3>Independent Developer - ToxicxTech / Nyx</h3><p>Design, build and maintain the projects above, from the API and database to deployment, monitoring and user support. Client work: website and promo video for Meru Naturals, a local beauty business in Meru Town.</p></div>
+        <div class="tl-item"><span class="tl-date">Expected 2027</span><h3>Kenya Methodist University (KeMU)</h3><p>Software Engineering, final year. Coursework covers software design, databases and systems. Most of my practical backend experience comes from the live projects above, built alongside my degree.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta" id="contact">
+    <div class="wrap narrow">
+      <h2 class="reveal">Let's build something that stays up.</h2>
+      <p class="reveal">If you are hiring for a junior backend role or an internship, I would love to hear from you.</p>
+      <p class="contact-lines reveal">
         Email: <a href="mailto:rtxclinton@gmail.com">rtxclinton@gmail.com</a><br>
         Phone: <a href="tel:+254114885159">+254 114 885 159</a><br>
         GitHub: <a href="https://github.com/xhclintohn" target="_blank" rel="noopener">github.com/xhclintohn</a><br>
         Location: Meru, Kenya
       </p>
-      <div class="cta-row">
+      <div class="cta-row reveal">
         <a class="btn btn-primary" href="mailto:rtxclinton@gmail.com">Email me</a>
         <a class="btn btn-cv" href="Clinton_Mwenda_CV.pdf" download="Clinton_Mwenda_CV.pdf">Download CV (PDF)</a>
       </div>
