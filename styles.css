@@ -11,7 +11,7 @@ body {
 }
 .wrap { max-width: 1340px; margin: 0 auto; padding: 0 40px; }
 a { color: #111; }
-h1 { font-size: 140px; line-height: 0.95; letter-spacing: -4px; font-weight: 900; margin: 0; color: #111; }
+h1 { font-size: 108px; line-height: 0.95; letter-spacing: -3px; font-weight: 900; margin: 0; color: #111; }
 h2 { margin: 0; }
 p { margin: 0 0 14px; }
 
@@ -100,7 +100,7 @@ p { margin: 0 0 14px; }
 
 @media (max-width: 900px) {
   .wrap { padding: 0 20px; }
-  h1 { font-size: 64px; letter-spacing: -2px; }
+  h1 { font-size: 54px; letter-spacing: -2px; }
   .hero, .about, .work, .contact { grid-template-columns: 1fr; gap: 32px; }
   .hero { min-height: auto; padding-top: 20px; }
   .hero-sub { margin: 32px 0 48px; }
