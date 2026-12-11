@@ -57,17 +57,31 @@ links.forEach(function (link) {
   });
 });
 
-// Hero card 3D tilt on mouse move (desktop only)
-var heroCard = document.getElementById("heroCard");
-if (heroCard && window.matchMedia("(hover: hover)").matches) {
-  var heroVisual = heroCard.parentElement;
-  heroVisual.addEventListener("mousemove", function (e) {
-    var r = heroCard.getBoundingClientRect();
-    var x = (e.clientX - r.left) / r.width - 0.5;
-    var y = (e.clientY - r.top) / r.height - 0.5;
-    heroCard.style.transform = "rotateY(" + (x * 12) + "deg) rotateX(" + (-y * 10) + "deg)";
+// 3D cube: spins on its own, drag to spin it yourself (mouse and touch)
+var cube = document.getElementById("cube");
+var cubeScene = document.getElementById("cubeScene");
+if (cube && cubeScene) {
+  var rotX = -18, rotY = 0, dragging = false, lastX = 0, lastY = 0;
+  function applyRot() { cube.style.transform = "rotateX(" + rotX + "deg) rotateY(" + rotY + "deg)"; }
+  (function tick() {
+    if (!dragging) { rotY += 0.35; applyRot(); }
+    requestAnimationFrame(tick);
+  })();
+  cubeScene.addEventListener("pointerdown", function (e) {
+    dragging = true; lastX = e.clientX; lastY = e.clientY;
+    cubeScene.setPointerCapture(e.pointerId);
   });
-  heroVisual.addEventListener("mouseleave", function () { heroCard.style.transform = ""; });
+  cubeScene.addEventListener("pointermove", function (e) {
+    if (!dragging) return;
+    rotY += (e.clientX - lastX) * 0.5;
+    rotX -= (e.clientY - lastY) * 0.5;
+    rotX = Math.max(-80, Math.min(80, rotX));
+    lastX = e.clientX; lastY = e.clientY;
+    applyRot();
+  });
+  function endDrag() { dragging = false; }
+  cubeScene.addEventListener("pointerup", endDrag);
+  cubeScene.addEventListener("pointercancel", endDrag);
 }
 
 // Copy email
