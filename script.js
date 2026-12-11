@@ -61,12 +61,15 @@ links.forEach(function (link) {
 var cube = document.getElementById("cube");
 var cubeScene = document.getElementById("cubeScene");
 if (cube && cubeScene) {
-  var rotX = -18, rotY = 0, dragging = false, lastX = 0, lastY = 0;
+  var rotX = -18, rotY = 0, dragging = false, lastX = 0, lastY = 0, speed = 0.35;
   function applyRot() { cube.style.transform = "rotateX(" + rotX + "deg) rotateY(" + rotY + "deg)"; }
   (function tick() {
-    if (!dragging) { rotY += 0.35; applyRot(); }
+    if (!dragging) { rotY += speed; applyRot(); }
     requestAnimationFrame(tick);
   })();
+  // Hovering the cube speeds it up, leaving it slows it back down
+  cubeScene.addEventListener("pointerenter", function () { speed = 1.4; });
+  cubeScene.addEventListener("pointerleave", function () { speed = 0.35; });
   cubeScene.addEventListener("pointerdown", function (e) {
     dragging = true; lastX = e.clientX; lastY = e.clientY;
     cubeScene.setPointerCapture(e.pointerId);
@@ -84,16 +87,26 @@ if (cube && cubeScene) {
   cubeScene.addEventListener("pointercancel", endDrag);
 }
 
-// Copy email
+// Copy email: the button itself turns into "Copied", then back to "Copy"
 var copyBtn = document.getElementById("copyEmail");
 var copyNote = document.getElementById("copyNote");
 if (copyBtn) {
+  var copyTimer = null;
   copyBtn.addEventListener("click", function () {
     var email = "rtxclinton@gmail.com";
+    function showCopied() {
+      copyBtn.textContent = "Copied";
+      copyBtn.classList.add("copied");
+      if (copyNote) copyNote.textContent = "Email copied";
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        copyBtn.textContent = "Copy";
+        copyBtn.classList.remove("copied");
+        if (copyNote) copyNote.textContent = "";
+      }, 2000);
+    }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(email).then(function () {
-        copyNote.textContent = "Email copied";
-      }, function () { copyNote.textContent = email; });
+      navigator.clipboard.writeText(email).then(showCopied, function () { copyNote.textContent = email; });
     } else {
       copyNote.textContent = email;
     }
