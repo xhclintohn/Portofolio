@@ -18,7 +18,7 @@ Simplefolio, a clean portfolio template by Jacobo Martínez:
 https://github.com/cobiwave/simplefolio
 
 I took the template and made it mine: dark theme, my projects, my
-words. The template credit stays in the footer of the site.
+words.
 
 ## Run it locally
 
