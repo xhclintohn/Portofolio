@@ -1,15 +1,24 @@
-# Portofolio - Clinton Mwenda
+# Portofolio - xhclinton
 
-Personal portfolio for Clinton Mwenda, backend developer and final-year Software Engineering student at Kenya Methodist University (expected graduation 2027).
+Personal portfolio for xhclinton, full-stack developer.
 
 Live: https://portfolio.xhclinton.me
 
 ## What is in here
 
 - `index.html` - the whole site, one page
-- `styles.css` - styling, responsive, no framework
-- `script.js` - mobile menu and footer year
+- `styles.css` - plain CSS, no framework, no build step
+- `script.js` - reveal on scroll, a small tilt on the project images, footer year
+- `assets/` - real project logos
 - `Clinton_Mwenda_CV.pdf` - CV download
+
+## Based on
+
+Simplefolio, a clean portfolio template by Jacobo Martínez:
+https://github.com/cobiwave/simplefolio
+
+I took the template and made it mine: dark theme, my projects, my
+words. The template credit stays in the footer of the site.
 
 ## Run it locally
 
