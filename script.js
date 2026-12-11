@@ -57,6 +57,19 @@ links.forEach(function (link) {
   });
 });
 
+// Hero card 3D tilt on mouse move (desktop only)
+var heroCard = document.getElementById("heroCard");
+if (heroCard && window.matchMedia("(hover: hover)").matches) {
+  var heroVisual = heroCard.parentElement;
+  heroVisual.addEventListener("mousemove", function (e) {
+    var r = heroCard.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width - 0.5;
+    var y = (e.clientY - r.top) / r.height - 0.5;
+    heroCard.style.transform = "rotateY(" + (x * 12) + "deg) rotateX(" + (-y * 10) + "deg)";
+  });
+  heroVisual.addEventListener("mouseleave", function () { heroCard.style.transform = ""; });
+}
+
 // Copy email
 var copyBtn = document.getElementById("copyEmail");
 var copyNote = document.getElementById("copyNote");
